@@ -40,7 +40,7 @@ export const PRODUCTS: Product[] = [
     desc: "Bezpieczny transport." },
 ];
 
-const CATEGORIES = [
+export const CATEGORIES = [
   { key: "classic", name: "Classic" },
   { key: "pro", name: "Pro" },
   { key: "thinning", name: "Degażówki" },
@@ -51,4 +51,5 @@ const CATEGORIES = [
   { key: "accessories", name: "Akcesoria" },
   { key: "leasing", name: "Leasing" },
 ];
+
 export default PRODUCTS;
